@@ -1,0 +1,6 @@
+{
+  "name": "حضورنگار AI",
+  "description": "سامانه آفلاین حضورغیاب QR کلاس‌های هوش مصنوعی با قابلیت صدور کارت چاپ و دانلود گزارش هفتگی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

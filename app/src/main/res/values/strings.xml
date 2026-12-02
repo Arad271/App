@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">حضورنگار AI</string>
+    <string name="app_subtitle">سامانه آفلاین حضورغیاب هوشمند</string>
+
+    <!-- Navigation -->
+    <string name="nav_classes">کلاس‌ها</string>
+    <string name="nav_students">دانش‌آموزان</string>
+    <string name="nav_reports">گزارش هفتگی</string>
+
+    <!-- Common -->
+    <string name="action_add">افزودن</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_close">بستن</string>
+    <string name="action_search">جستجو</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_share">اشتراک‌گذاری</string>
+    <string name="badge_offline">آفلاین</string>
+    <string name="theme_toggle_cd">تغییر تم روشن و تیره</string>
+
+    <!-- Curriculum Menu -->
+    <string name="curriculum_title">منوی کلاس‌های AI</string>
+    <string name="chapters_label">فصل‌ها</string>
+    <string name="sections_label">قسمت‌ها</string>
+    <string name="classes_label">کلاس‌ها</string>
+    <string name="enter_class_scan">ورود و اسکن QR</string>
+    <string name="add_chapter">فصل جدید</string>
+    <string name="add_section">قسمت جدید</string>
+    <string name="add_class">کلاس جدید</string>
+    <string name="empty_classes">هنوز کلاسی در این قسمت ثبت نشده است</string>
+    <string name="present_today_format">حاضر امروز: %1$d از %2$d</string>
+
+    <!-- Scanner -->
+    <string name="scanner_title">اسکنر سریع QR</string>
+    <string name="scanner_hint">کارت QR دانش‌آموز را مقابل دوربین بگیرید</string>
+    <string name="scanner_permission_title">نیاز به دسترسی دوربین</string>
+    <string name="scanner_permission_desc">برای اسکن فوق‌سریع کد QR دانش‌آموزان، لطفاً مجوز دوربین را فعال کنید.</string>
+    <string name="scanner_permission_grant">فعال‌سازی دوربین</string>
+    <string name="scanner_manual_checkin">ثبت دستی</string>
+    <string name="scanner_torch_cd">روشن و خاموش کردن چراغ‌قوه</string>
+    <string name="scanner_status_checked_in">حضور با موفقیت ثبت شد</string>
+    <string name="scanner_status_duplicate">حضور قبلاً ثبت شده است</string>
+    <string name="scanner_status_unknown">کد QR در لیست دانش‌آموزان یافت نشد</string>
+    <string name="scanner_present_list">لیست حاضرین امروز</string>
+    <string name="scanner_no_scans_yet">هنوز هیچ کارتی امروز اسکن نشده است</string>
+
+    <!-- Students & Printable Cards -->
+    <string name="students_title">دانش‌آموزان و کارت QR</string>
+    <string name="students_search_hint">جستجو با نام، کد یا گروه…</string>
+    <string name="students_print_all_pdf">چاپ گروهی کارت‌ها (PDF)</string>
+    <string name="students_download_pdf">دانلود PDF همه کارت‌ها</string>
+    <string name="students_import_names">ورود گروهی اسامی</string>
+    <string name="students_add_new">دانش‌آموز جدید</string>
+    <string name="card_print_single">چاپ مستقیم کارت</string>
+    <string name="card_save_png">دانلود تصویر کارت (PNG)</string>
+    <string name="card_qr_cd">کد QR اختصاصی دانش‌آموز</string>
+
+    <!-- Weekly Reports -->
+    <string name="reports_title">گزارش‌های هفتگی</string>
+    <string name="reports_download_txt">دانلود فایل TXT</string>
+    <string name="reports_save_as_txt">ذخیره TXT در مسیر دلخواه</string>
+    <string name="reports_all_classes">همه کلاس‌های AI</string>
+    <string name="reports_total_scans">کل اسکن‌های هفته</string>
+    <string name="reports_unique_students">دانش‌آموزان حاضر</string>
+    <string name="reports_attendance_rate">میانگین حضور</string>
+    <string name="reports_daily_chart">آمار روزانه هفته</string>
+    <string name="reports_recent_records">جزئیات حضور ثبت‌شده</string>
+    <string name="reports_empty_week">در این هفته هنوز هیچ حضوری ثبت نشده است</string>
+</resources>
